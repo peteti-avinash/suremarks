@@ -11,4 +11,4 @@ Found a mistake? Open an issue and name the question. A wrong answer key is the 
 
 Independent. Not connected with NISM or SEBI. No real or remembered exam questions. Not advice to trade.
 
-A longer paper with 100 questions will be sold separately. It is not in this repository.
+A longer paper with 100 other questions is [sold separately for ₹149](https://suremarks.myinstamojo.com/product/suremarks-full-practice-paper-for-nism-serie). It is not in this repository.
