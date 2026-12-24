@@ -4,7 +4,7 @@ A free practice test for the NISM Series VIII (Equity Derivatives) exam: **https
 
 - 20 original questions, scored like the exam: one mark for a right answer, a quarter off for a wrong one.
 - After each answer you say how sure you are. The report puts "very sure and wrong" first.
-- A table of the rules that changed between 2024 and December 2026, each with a link to the SEBI or NSE circular.
+- [Nine rules that changed since November 2024](https://peteti-avinash.github.io/suremarks/rule-changes/): the old rule, the new rule, an example and the SEBI or NSE circular for each.
 - One HTML file. No sign-up, no tracking. Answers stay on your device.
 
 Found a mistake? Open an issue and name the question. A wrong answer key is the worst thing a practice test can have.
